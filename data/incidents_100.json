@@ -1,0 +1,2033 @@
+[
+  {
+    "ticket_id": "INC2001",
+    "short_description": "Firewall blocking traffic",
+    "description": "User reports: Firewall blocking traffic. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Network instability",
+    "resolution_steps": [
+      "Close background apps",
+      "Restart system"
+    ],
+    "category": "Hardware",
+    "subcategory": "Laptop",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "firewall",
+      "blocking",
+      "traffic"
+    ]
+  },
+  {
+    "ticket_id": "INC2002",
+    "short_description": "Laptop running very slow",
+    "description": "User reports: Laptop running very slow. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Security policy restriction",
+    "resolution_steps": [
+      "Update drivers",
+      "Reconnect device"
+    ],
+    "category": "Hardware",
+    "subcategory": "Printer",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "laptop",
+      "running",
+      "very"
+    ]
+  },
+  {
+    "ticket_id": "INC2003",
+    "short_description": "VPN disconnects after login",
+    "description": "User reports: VPN disconnects after login. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Background processes consuming resources",
+    "resolution_steps": [
+      "Restart cloud service",
+      "Check logs"
+    ],
+    "category": "Hardware",
+    "subcategory": "Laptop",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "vpn",
+      "disconnects",
+      "after"
+    ]
+  },
+  {
+    "ticket_id": "INC2004",
+    "short_description": "Laptop running very slow",
+    "description": "User reports: Laptop running very slow. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Update drivers",
+      "Reconnect device"
+    ],
+    "category": "Security",
+    "subcategory": "Firewall",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "laptop",
+      "running",
+      "very"
+    ]
+  },
+  {
+    "ticket_id": "INC2005",
+    "short_description": "Access denied error",
+    "description": "User reports: Access denied error. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Expired session/token",
+    "resolution_steps": [
+      "Close background apps",
+      "Restart system"
+    ],
+    "category": "Hardware",
+    "subcategory": "Laptop",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "access",
+      "denied",
+      "error"
+    ]
+  },
+  {
+    "ticket_id": "INC2006",
+    "short_description": "WiFi keeps dropping intermittently",
+    "description": "User reports: WiFi keeps dropping intermittently. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Background processes consuming resources",
+    "resolution_steps": [
+      "Restart cloud service",
+      "Check logs"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "wifi",
+      "keeps",
+      "dropping"
+    ]
+  },
+  {
+    "ticket_id": "INC2007",
+    "short_description": "Outlook not syncing emails",
+    "description": "User reports: Outlook not syncing emails. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Update drivers",
+      "Reconnect device"
+    ],
+    "category": "Network",
+    "subcategory": "WiFi",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "outlook",
+      "not",
+      "syncing"
+    ]
+  },
+  {
+    "ticket_id": "INC2008",
+    "short_description": "Access denied error",
+    "description": "User reports: Access denied error. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Misconfigured settings",
+    "resolution_steps": [
+      "Close background apps",
+      "Restart system"
+    ],
+    "category": "Hardware",
+    "subcategory": "Laptop",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "access",
+      "denied",
+      "error"
+    ]
+  },
+  {
+    "ticket_id": "INC2009",
+    "short_description": "Firewall blocking traffic",
+    "description": "User reports: Firewall blocking traffic. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Corrupted configuration",
+    "resolution_steps": [
+      "Restart system",
+      "Update software",
+      "Retry operation"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "firewall",
+      "blocking",
+      "traffic"
+    ]
+  },
+  {
+    "ticket_id": "INC2010",
+    "short_description": "Access denied error",
+    "description": "User reports: Access denied error. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Expired session/token",
+    "resolution_steps": [
+      "Close background apps",
+      "Restart system"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "access",
+      "denied",
+      "error"
+    ]
+  },
+  {
+    "ticket_id": "INC2011",
+    "short_description": "Database connection timeout",
+    "description": "User reports: Database connection timeout. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Driver incompatibility",
+    "resolution_steps": [
+      "Restart system",
+      "Update software",
+      "Retry operation"
+    ],
+    "category": "Network",
+    "subcategory": "WiFi",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "database",
+      "connection",
+      "timeout"
+    ]
+  },
+  {
+    "ticket_id": "INC2012",
+    "short_description": "Printer not responding",
+    "description": "User reports: Printer not responding. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Close background apps",
+      "Restart system"
+    ],
+    "category": "Software",
+    "subcategory": "Application",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "printer",
+      "not",
+      "responding"
+    ]
+  },
+  {
+    "ticket_id": "INC2013",
+    "short_description": "Application crashes on launch",
+    "description": "User reports: Application crashes on launch. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Incorrect credentials",
+    "resolution_steps": [
+      "Close background apps",
+      "Restart system"
+    ],
+    "category": "Performance",
+    "subcategory": "System",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "application",
+      "crashes",
+      "on"
+    ]
+  },
+  {
+    "ticket_id": "INC2014",
+    "short_description": "Azure VM not starting",
+    "description": "User reports: Azure VM not starting. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Corrupted configuration",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Access",
+    "subcategory": "Permissions",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "azure",
+      "vm",
+      "not"
+    ]
+  },
+  {
+    "ticket_id": "INC2015",
+    "short_description": "Azure VM not starting",
+    "description": "User reports: Azure VM not starting. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Misconfigured settings",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Software",
+    "subcategory": "Application",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "azure",
+      "vm",
+      "not"
+    ]
+  },
+  {
+    "ticket_id": "INC2016",
+    "short_description": "Printer not responding",
+    "description": "User reports: Printer not responding. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Service outage",
+    "resolution_steps": [
+      "Restart system",
+      "Update software",
+      "Retry operation"
+    ],
+    "category": "Network",
+    "subcategory": "WiFi",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "printer",
+      "not",
+      "responding"
+    ]
+  },
+  {
+    "ticket_id": "INC2017",
+    "short_description": "Azure VM not starting",
+    "description": "User reports: Azure VM not starting. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Outdated client software",
+    "resolution_steps": [
+      "Close background apps",
+      "Restart system"
+    ],
+    "category": "Access",
+    "subcategory": "Permissions",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "azure",
+      "vm",
+      "not"
+    ]
+  },
+  {
+    "ticket_id": "INC2018",
+    "short_description": "System high CPU usage",
+    "description": "User reports: System high CPU usage. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Corrupted configuration",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Access",
+    "subcategory": "Permissions",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "system",
+      "high",
+      "cpu"
+    ]
+  },
+  {
+    "ticket_id": "INC2019",
+    "short_description": "Firewall blocking traffic",
+    "description": "User reports: Firewall blocking traffic. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Outdated client software",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Hardware",
+    "subcategory": "Printer",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "firewall",
+      "blocking",
+      "traffic"
+    ]
+  },
+  {
+    "ticket_id": "INC2020",
+    "short_description": "Access denied error",
+    "description": "User reports: Access denied error. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Service outage",
+    "resolution_steps": [
+      "Restart system",
+      "Update software",
+      "Retry operation"
+    ],
+    "category": "Database",
+    "subcategory": "SQL",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "access",
+      "denied",
+      "error"
+    ]
+  },
+  {
+    "ticket_id": "INC2021",
+    "short_description": "System high CPU usage",
+    "description": "User reports: System high CPU usage. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Driver incompatibility",
+    "resolution_steps": [
+      "Reconfigure application",
+      "Clear cache",
+      "Restart app"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "system",
+      "high",
+      "cpu"
+    ]
+  },
+  {
+    "ticket_id": "INC2022",
+    "short_description": "System high CPU usage",
+    "description": "User reports: System high CPU usage. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Expired session/token",
+    "resolution_steps": [
+      "Close background apps",
+      "Restart system"
+    ],
+    "category": "Security",
+    "subcategory": "Firewall",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "system",
+      "high",
+      "cpu"
+    ]
+  },
+  {
+    "ticket_id": "INC2023",
+    "short_description": "Printer not responding",
+    "description": "User reports: Printer not responding. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Network instability",
+    "resolution_steps": [
+      "Check network connection",
+      "Reconnect",
+      "Restart router"
+    ],
+    "category": "Hardware",
+    "subcategory": "Printer",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "printer",
+      "not",
+      "responding"
+    ]
+  },
+  {
+    "ticket_id": "INC2024",
+    "short_description": "System high CPU usage",
+    "description": "User reports: System high CPU usage. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Security policy restriction",
+    "resolution_steps": [
+      "Check network connection",
+      "Reconnect",
+      "Restart router"
+    ],
+    "category": "Hardware",
+    "subcategory": "Laptop",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "system",
+      "high",
+      "cpu"
+    ]
+  },
+  {
+    "ticket_id": "INC2025",
+    "short_description": "Outlook not syncing emails",
+    "description": "User reports: Outlook not syncing emails. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Reset password",
+      "Login again"
+    ],
+    "category": "Software",
+    "subcategory": "Application",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "outlook",
+      "not",
+      "syncing"
+    ]
+  },
+  {
+    "ticket_id": "INC2026",
+    "short_description": "Printer not responding",
+    "description": "User reports: Printer not responding. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Background processes consuming resources",
+    "resolution_steps": [
+      "Restart system",
+      "Update software",
+      "Retry operation"
+    ],
+    "category": "Cloud",
+    "subcategory": "Azure",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "printer",
+      "not",
+      "responding"
+    ]
+  },
+  {
+    "ticket_id": "INC2027",
+    "short_description": "Printer not responding",
+    "description": "User reports: Printer not responding. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Network instability",
+    "resolution_steps": [
+      "Reset password",
+      "Login again"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "printer",
+      "not",
+      "responding"
+    ]
+  },
+  {
+    "ticket_id": "INC2028",
+    "short_description": "WiFi keeps dropping intermittently",
+    "description": "User reports: WiFi keeps dropping intermittently. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Reset password",
+      "Login again"
+    ],
+    "category": "Hardware",
+    "subcategory": "Laptop",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "wifi",
+      "keeps",
+      "dropping"
+    ]
+  },
+  {
+    "ticket_id": "INC2029",
+    "short_description": "WiFi keeps dropping intermittently",
+    "description": "User reports: WiFi keeps dropping intermittently. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Restart system",
+      "Update software",
+      "Retry operation"
+    ],
+    "category": "Network",
+    "subcategory": "WiFi",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "wifi",
+      "keeps",
+      "dropping"
+    ]
+  },
+  {
+    "ticket_id": "INC2030",
+    "short_description": "Azure VM not starting",
+    "description": "User reports: Azure VM not starting. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Driver incompatibility",
+    "resolution_steps": [
+      "Check network connection",
+      "Reconnect",
+      "Restart router"
+    ],
+    "category": "Security",
+    "subcategory": "Firewall",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "azure",
+      "vm",
+      "not"
+    ]
+  },
+  {
+    "ticket_id": "INC2031",
+    "short_description": "VPN disconnects after login",
+    "description": "User reports: VPN disconnects after login. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Network instability",
+    "resolution_steps": [
+      "Update firewall rules",
+      "Allow traffic"
+    ],
+    "category": "Software",
+    "subcategory": "Application",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "vpn",
+      "disconnects",
+      "after"
+    ]
+  },
+  {
+    "ticket_id": "INC2032",
+    "short_description": "Laptop running very slow",
+    "description": "User reports: Laptop running very slow. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Incorrect credentials",
+    "resolution_steps": [
+      "Update drivers",
+      "Reconnect device"
+    ],
+    "category": "Database",
+    "subcategory": "SQL",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "laptop",
+      "running",
+      "very"
+    ]
+  },
+  {
+    "ticket_id": "INC2033",
+    "short_description": "Database connection timeout",
+    "description": "User reports: Database connection timeout. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Incorrect credentials",
+    "resolution_steps": [
+      "Reconfigure application",
+      "Clear cache",
+      "Restart app"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "database",
+      "connection",
+      "timeout"
+    ]
+  },
+  {
+    "ticket_id": "INC2034",
+    "short_description": "Firewall blocking traffic",
+    "description": "User reports: Firewall blocking traffic. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Expired session/token",
+    "resolution_steps": [
+      "Restart cloud service",
+      "Check logs"
+    ],
+    "category": "Software",
+    "subcategory": "Application",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "firewall",
+      "blocking",
+      "traffic"
+    ]
+  },
+  {
+    "ticket_id": "INC2035",
+    "short_description": "Firewall blocking traffic",
+    "description": "User reports: Firewall blocking traffic. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Background processes consuming resources",
+    "resolution_steps": [
+      "Optimize queries",
+      "Restart DB service"
+    ],
+    "category": "Database",
+    "subcategory": "SQL",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "firewall",
+      "blocking",
+      "traffic"
+    ]
+  },
+  {
+    "ticket_id": "INC2036",
+    "short_description": "Application crashes on launch",
+    "description": "User reports: Application crashes on launch. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Incorrect credentials",
+    "resolution_steps": [
+      "Optimize queries",
+      "Restart DB service"
+    ],
+    "category": "Cloud",
+    "subcategory": "Azure",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "application",
+      "crashes",
+      "on"
+    ]
+  },
+  {
+    "ticket_id": "INC2037",
+    "short_description": "Laptop running very slow",
+    "description": "User reports: Laptop running very slow. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Background processes consuming resources",
+    "resolution_steps": [
+      "Restart system",
+      "Update software",
+      "Retry operation"
+    ],
+    "category": "Security",
+    "subcategory": "Firewall",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "laptop",
+      "running",
+      "very"
+    ]
+  },
+  {
+    "ticket_id": "INC2038",
+    "short_description": "VPN disconnects after login",
+    "description": "User reports: VPN disconnects after login. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Outdated client software",
+    "resolution_steps": [
+      "Reset password",
+      "Login again"
+    ],
+    "category": "Database",
+    "subcategory": "SQL",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "vpn",
+      "disconnects",
+      "after"
+    ]
+  },
+  {
+    "ticket_id": "INC2039",
+    "short_description": "Application crashes on launch",
+    "description": "User reports: Application crashes on launch. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Optimize queries",
+      "Restart DB service"
+    ],
+    "category": "Performance",
+    "subcategory": "System",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "application",
+      "crashes",
+      "on"
+    ]
+  },
+  {
+    "ticket_id": "INC2040",
+    "short_description": "Outlook not syncing emails",
+    "description": "User reports: Outlook not syncing emails. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Background processes consuming resources",
+    "resolution_steps": [
+      "Restart system",
+      "Update software",
+      "Retry operation"
+    ],
+    "category": "Security",
+    "subcategory": "Firewall",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "outlook",
+      "not",
+      "syncing"
+    ]
+  },
+  {
+    "ticket_id": "INC2041",
+    "short_description": "Access denied error",
+    "description": "User reports: Access denied error. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Service outage",
+    "resolution_steps": [
+      "Reconfigure application",
+      "Clear cache",
+      "Restart app"
+    ],
+    "category": "Network",
+    "subcategory": "WiFi",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "access",
+      "denied",
+      "error"
+    ]
+  },
+  {
+    "ticket_id": "INC2042",
+    "short_description": "VPN disconnects after login",
+    "description": "User reports: VPN disconnects after login. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Corrupted configuration",
+    "resolution_steps": [
+      "Update firewall rules",
+      "Allow traffic"
+    ],
+    "category": "Software",
+    "subcategory": "Application",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "vpn",
+      "disconnects",
+      "after"
+    ]
+  },
+  {
+    "ticket_id": "INC2043",
+    "short_description": "Outlook not syncing emails",
+    "description": "User reports: Outlook not syncing emails. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Check network connection",
+      "Reconnect",
+      "Restart router"
+    ],
+    "category": "Security",
+    "subcategory": "Firewall",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "outlook",
+      "not",
+      "syncing"
+    ]
+  },
+  {
+    "ticket_id": "INC2044",
+    "short_description": "VPN disconnects after login",
+    "description": "User reports: VPN disconnects after login. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "vpn",
+      "disconnects",
+      "after"
+    ]
+  },
+  {
+    "ticket_id": "INC2045",
+    "short_description": "Azure VM not starting",
+    "description": "User reports: Azure VM not starting. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Background processes consuming resources",
+    "resolution_steps": [
+      "Close background apps",
+      "Restart system"
+    ],
+    "category": "Software",
+    "subcategory": "Application",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "azure",
+      "vm",
+      "not"
+    ]
+  },
+  {
+    "ticket_id": "INC2046",
+    "short_description": "WiFi keeps dropping intermittently",
+    "description": "User reports: WiFi keeps dropping intermittently. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Outdated client software",
+    "resolution_steps": [
+      "Check network connection",
+      "Reconnect",
+      "Restart router"
+    ],
+    "category": "Cloud",
+    "subcategory": "Azure",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "wifi",
+      "keeps",
+      "dropping"
+    ]
+  },
+  {
+    "ticket_id": "INC2047",
+    "short_description": "Outlook not syncing emails",
+    "description": "User reports: Outlook not syncing emails. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Service outage",
+    "resolution_steps": [
+      "Update drivers",
+      "Reconnect device"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "outlook",
+      "not",
+      "syncing"
+    ]
+  },
+  {
+    "ticket_id": "INC2048",
+    "short_description": "Firewall blocking traffic",
+    "description": "User reports: Firewall blocking traffic. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Optimize queries",
+      "Restart DB service"
+    ],
+    "category": "Cloud",
+    "subcategory": "Azure",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "firewall",
+      "blocking",
+      "traffic"
+    ]
+  },
+  {
+    "ticket_id": "INC2049",
+    "short_description": "WiFi keeps dropping intermittently",
+    "description": "User reports: WiFi keeps dropping intermittently. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Reconfigure application",
+      "Clear cache",
+      "Restart app"
+    ],
+    "category": "Software",
+    "subcategory": "Application",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "wifi",
+      "keeps",
+      "dropping"
+    ]
+  },
+  {
+    "ticket_id": "INC2050",
+    "short_description": "Database connection timeout",
+    "description": "User reports: Database connection timeout. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Service outage",
+    "resolution_steps": [
+      "Close background apps",
+      "Restart system"
+    ],
+    "category": "Security",
+    "subcategory": "Firewall",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "database",
+      "connection",
+      "timeout"
+    ]
+  },
+  {
+    "ticket_id": "INC2051",
+    "short_description": "Database connection timeout",
+    "description": "User reports: Database connection timeout. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Expired session/token",
+    "resolution_steps": [
+      "Restart cloud service",
+      "Check logs"
+    ],
+    "category": "Performance",
+    "subcategory": "System",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "database",
+      "connection",
+      "timeout"
+    ]
+  },
+  {
+    "ticket_id": "INC2052",
+    "short_description": "Access denied error",
+    "description": "User reports: Access denied error. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Update firewall rules",
+      "Allow traffic"
+    ],
+    "category": "Hardware",
+    "subcategory": "Laptop",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "access",
+      "denied",
+      "error"
+    ]
+  },
+  {
+    "ticket_id": "INC2053",
+    "short_description": "Application crashes on launch",
+    "description": "User reports: Application crashes on launch. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Outdated client software",
+    "resolution_steps": [
+      "Update drivers",
+      "Reconnect device"
+    ],
+    "category": "Hardware",
+    "subcategory": "Printer",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "application",
+      "crashes",
+      "on"
+    ]
+  },
+  {
+    "ticket_id": "INC2054",
+    "short_description": "Access denied error",
+    "description": "User reports: Access denied error. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Update firewall rules",
+      "Allow traffic"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "access",
+      "denied",
+      "error"
+    ]
+  },
+  {
+    "ticket_id": "INC2055",
+    "short_description": "Firewall blocking traffic",
+    "description": "User reports: Firewall blocking traffic. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Service outage",
+    "resolution_steps": [
+      "Update drivers",
+      "Reconnect device"
+    ],
+    "category": "Cloud",
+    "subcategory": "Azure",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "firewall",
+      "blocking",
+      "traffic"
+    ]
+  },
+  {
+    "ticket_id": "INC2056",
+    "short_description": "Azure VM not starting",
+    "description": "User reports: Azure VM not starting. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Network instability",
+    "resolution_steps": [
+      "Reconfigure application",
+      "Clear cache",
+      "Restart app"
+    ],
+    "category": "Cloud",
+    "subcategory": "Azure",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "azure",
+      "vm",
+      "not"
+    ]
+  },
+  {
+    "ticket_id": "INC2057",
+    "short_description": "Laptop running very slow",
+    "description": "User reports: Laptop running very slow. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Network instability",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "laptop",
+      "running",
+      "very"
+    ]
+  },
+  {
+    "ticket_id": "INC2058",
+    "short_description": "Laptop running very slow",
+    "description": "User reports: Laptop running very slow. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Corrupted configuration",
+    "resolution_steps": [
+      "Restart cloud service",
+      "Check logs"
+    ],
+    "category": "Performance",
+    "subcategory": "System",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "laptop",
+      "running",
+      "very"
+    ]
+  },
+  {
+    "ticket_id": "INC2059",
+    "short_description": "Azure VM not starting",
+    "description": "User reports: Azure VM not starting. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Background processes consuming resources",
+    "resolution_steps": [
+      "Update drivers",
+      "Reconnect device"
+    ],
+    "category": "Network",
+    "subcategory": "WiFi",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "azure",
+      "vm",
+      "not"
+    ]
+  },
+  {
+    "ticket_id": "INC2060",
+    "short_description": "Firewall blocking traffic",
+    "description": "User reports: Firewall blocking traffic. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Optimize queries",
+      "Restart DB service"
+    ],
+    "category": "Performance",
+    "subcategory": "System",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "firewall",
+      "blocking",
+      "traffic"
+    ]
+  },
+  {
+    "ticket_id": "INC2061",
+    "short_description": "Firewall blocking traffic",
+    "description": "User reports: Firewall blocking traffic. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Optimize queries",
+      "Restart DB service"
+    ],
+    "category": "Hardware",
+    "subcategory": "Printer",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "firewall",
+      "blocking",
+      "traffic"
+    ]
+  },
+  {
+    "ticket_id": "INC2062",
+    "short_description": "Printer not responding",
+    "description": "User reports: Printer not responding. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "printer",
+      "not",
+      "responding"
+    ]
+  },
+  {
+    "ticket_id": "INC2063",
+    "short_description": "User unable to login",
+    "description": "User reports: User unable to login. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Service outage",
+    "resolution_steps": [
+      "Optimize queries",
+      "Restart DB service"
+    ],
+    "category": "Hardware",
+    "subcategory": "Printer",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "user",
+      "unable",
+      "to"
+    ]
+  },
+  {
+    "ticket_id": "INC2064",
+    "short_description": "Database connection timeout",
+    "description": "User reports: Database connection timeout. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Background processes consuming resources",
+    "resolution_steps": [
+      "Close background apps",
+      "Restart system"
+    ],
+    "category": "Cloud",
+    "subcategory": "Azure",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "database",
+      "connection",
+      "timeout"
+    ]
+  },
+  {
+    "ticket_id": "INC2065",
+    "short_description": "Azure VM not starting",
+    "description": "User reports: Azure VM not starting. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Reconfigure application",
+      "Clear cache",
+      "Restart app"
+    ],
+    "category": "Software",
+    "subcategory": "Application",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "azure",
+      "vm",
+      "not"
+    ]
+  },
+  {
+    "ticket_id": "INC2066",
+    "short_description": "System high CPU usage",
+    "description": "User reports: System high CPU usage. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Database",
+    "subcategory": "SQL",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "system",
+      "high",
+      "cpu"
+    ]
+  },
+  {
+    "ticket_id": "INC2067",
+    "short_description": "Printer not responding",
+    "description": "User reports: Printer not responding. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Driver incompatibility",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Cloud",
+    "subcategory": "Azure",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "printer",
+      "not",
+      "responding"
+    ]
+  },
+  {
+    "ticket_id": "INC2068",
+    "short_description": "System high CPU usage",
+    "description": "User reports: System high CPU usage. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Service outage",
+    "resolution_steps": [
+      "Check network connection",
+      "Reconnect",
+      "Restart router"
+    ],
+    "category": "Software",
+    "subcategory": "Application",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "system",
+      "high",
+      "cpu"
+    ]
+  },
+  {
+    "ticket_id": "INC2069",
+    "short_description": "Access denied error",
+    "description": "User reports: Access denied error. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Restart cloud service",
+      "Check logs"
+    ],
+    "category": "Cloud",
+    "subcategory": "Azure",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "access",
+      "denied",
+      "error"
+    ]
+  },
+  {
+    "ticket_id": "INC2070",
+    "short_description": "Firewall blocking traffic",
+    "description": "User reports: Firewall blocking traffic. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Background processes consuming resources",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Hardware",
+    "subcategory": "Laptop",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "firewall",
+      "blocking",
+      "traffic"
+    ]
+  },
+  {
+    "ticket_id": "INC2071",
+    "short_description": "Laptop running very slow",
+    "description": "User reports: Laptop running very slow. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Outdated client software",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Database",
+    "subcategory": "SQL",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "laptop",
+      "running",
+      "very"
+    ]
+  },
+  {
+    "ticket_id": "INC2072",
+    "short_description": "Laptop running very slow",
+    "description": "User reports: Laptop running very slow. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Reconfigure application",
+      "Clear cache",
+      "Restart app"
+    ],
+    "category": "Network",
+    "subcategory": "WiFi",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "laptop",
+      "running",
+      "very"
+    ]
+  },
+  {
+    "ticket_id": "INC2073",
+    "short_description": "Access denied error",
+    "description": "User reports: Access denied error. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Expired session/token",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "access",
+      "denied",
+      "error"
+    ]
+  },
+  {
+    "ticket_id": "INC2074",
+    "short_description": "Application crashes on launch",
+    "description": "User reports: Application crashes on launch. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Service outage",
+    "resolution_steps": [
+      "Restart cloud service",
+      "Check logs"
+    ],
+    "category": "Access",
+    "subcategory": "Permissions",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "application",
+      "crashes",
+      "on"
+    ]
+  },
+  {
+    "ticket_id": "INC2075",
+    "short_description": "Printer not responding",
+    "description": "User reports: Printer not responding. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Expired session/token",
+    "resolution_steps": [
+      "Reset password",
+      "Login again"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "printer",
+      "not",
+      "responding"
+    ]
+  },
+  {
+    "ticket_id": "INC2076",
+    "short_description": "Database connection timeout",
+    "description": "User reports: Database connection timeout. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Outdated client software",
+    "resolution_steps": [
+      "Check network connection",
+      "Reconnect",
+      "Restart router"
+    ],
+    "category": "Security",
+    "subcategory": "Firewall",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "database",
+      "connection",
+      "timeout"
+    ]
+  },
+  {
+    "ticket_id": "INC2077",
+    "short_description": "Application crashes on launch",
+    "description": "User reports: Application crashes on launch. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Expired session/token",
+    "resolution_steps": [
+      "Check network connection",
+      "Reconnect",
+      "Restart router"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "application",
+      "crashes",
+      "on"
+    ]
+  },
+  {
+    "ticket_id": "INC2078",
+    "short_description": "Azure VM not starting",
+    "description": "User reports: Azure VM not starting. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Driver incompatibility",
+    "resolution_steps": [
+      "Reconfigure application",
+      "Clear cache",
+      "Restart app"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "azure",
+      "vm",
+      "not"
+    ]
+  },
+  {
+    "ticket_id": "INC2079",
+    "short_description": "VPN disconnects after login",
+    "description": "User reports: VPN disconnects after login. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Background processes consuming resources",
+    "resolution_steps": [
+      "Reconfigure application",
+      "Clear cache",
+      "Restart app"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "vpn",
+      "disconnects",
+      "after"
+    ]
+  },
+  {
+    "ticket_id": "INC2080",
+    "short_description": "System high CPU usage",
+    "description": "User reports: System high CPU usage. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Update drivers",
+      "Reconnect device"
+    ],
+    "category": "Performance",
+    "subcategory": "System",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "system",
+      "high",
+      "cpu"
+    ]
+  },
+  {
+    "ticket_id": "INC2081",
+    "short_description": "Database connection timeout",
+    "description": "User reports: Database connection timeout. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Reset password",
+      "Login again"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "database",
+      "connection",
+      "timeout"
+    ]
+  },
+  {
+    "ticket_id": "INC2082",
+    "short_description": "WiFi keeps dropping intermittently",
+    "description": "User reports: WiFi keeps dropping intermittently. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Network instability",
+    "resolution_steps": [
+      "Reset password",
+      "Login again"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "wifi",
+      "keeps",
+      "dropping"
+    ]
+  },
+  {
+    "ticket_id": "INC2083",
+    "short_description": "Access denied error",
+    "description": "User reports: Access denied error. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Restart cloud service",
+      "Check logs"
+    ],
+    "category": "Cloud",
+    "subcategory": "Azure",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "access",
+      "denied",
+      "error"
+    ]
+  },
+  {
+    "ticket_id": "INC2084",
+    "short_description": "Laptop running very slow",
+    "description": "User reports: Laptop running very slow. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Network instability",
+    "resolution_steps": [
+      "Check network connection",
+      "Reconnect",
+      "Restart router"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "laptop",
+      "running",
+      "very"
+    ]
+  },
+  {
+    "ticket_id": "INC2085",
+    "short_description": "System high CPU usage",
+    "description": "User reports: System high CPU usage. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Network instability",
+    "resolution_steps": [
+      "Reconfigure application",
+      "Clear cache",
+      "Restart app"
+    ],
+    "category": "Cloud",
+    "subcategory": "Azure",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "system",
+      "high",
+      "cpu"
+    ]
+  },
+  {
+    "ticket_id": "INC2086",
+    "short_description": "Application crashes on launch",
+    "description": "User reports: Application crashes on launch. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Security policy restriction",
+    "resolution_steps": [
+      "Update firewall rules",
+      "Allow traffic"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "application",
+      "crashes",
+      "on"
+    ]
+  },
+  {
+    "ticket_id": "INC2087",
+    "short_description": "WiFi keeps dropping intermittently",
+    "description": "User reports: WiFi keeps dropping intermittently. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Expired session/token",
+    "resolution_steps": [
+      "Restart system",
+      "Update software",
+      "Retry operation"
+    ],
+    "category": "Hardware",
+    "subcategory": "Printer",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "wifi",
+      "keeps",
+      "dropping"
+    ]
+  },
+  {
+    "ticket_id": "INC2088",
+    "short_description": "Printer not responding",
+    "description": "User reports: Printer not responding. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Misconfigured settings",
+    "resolution_steps": [
+      "Close background apps",
+      "Restart system"
+    ],
+    "category": "Hardware",
+    "subcategory": "Laptop",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "printer",
+      "not",
+      "responding"
+    ]
+  },
+  {
+    "ticket_id": "INC2089",
+    "short_description": "User unable to login",
+    "description": "User reports: User unable to login. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Update drivers",
+      "Reconnect device"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "user",
+      "unable",
+      "to"
+    ]
+  },
+  {
+    "ticket_id": "INC2090",
+    "short_description": "VPN disconnects after login",
+    "description": "User reports: VPN disconnects after login. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Driver incompatibility",
+    "resolution_steps": [
+      "Reconfigure application",
+      "Clear cache",
+      "Restart app"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "vpn",
+      "disconnects",
+      "after"
+    ]
+  },
+  {
+    "ticket_id": "INC2091",
+    "short_description": "Database connection timeout",
+    "description": "User reports: Database connection timeout. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Update firewall rules",
+      "Allow traffic"
+    ],
+    "category": "Database",
+    "subcategory": "SQL",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "database",
+      "connection",
+      "timeout"
+    ]
+  },
+  {
+    "ticket_id": "INC2092",
+    "short_description": "VPN disconnects after login",
+    "description": "User reports: VPN disconnects after login. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Hardware",
+    "subcategory": "Printer",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "vpn",
+      "disconnects",
+      "after"
+    ]
+  },
+  {
+    "ticket_id": "INC2093",
+    "short_description": "Printer not responding",
+    "description": "User reports: Printer not responding. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Driver incompatibility",
+    "resolution_steps": [
+      "Update drivers",
+      "Reconnect device"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "printer",
+      "not",
+      "responding"
+    ]
+  },
+  {
+    "ticket_id": "INC2094",
+    "short_description": "Firewall blocking traffic",
+    "description": "User reports: Firewall blocking traffic. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Permission issues",
+    "resolution_steps": [
+      "Reset password",
+      "Login again"
+    ],
+    "category": "Network",
+    "subcategory": "WiFi",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "firewall",
+      "blocking",
+      "traffic"
+    ]
+  },
+  {
+    "ticket_id": "INC2095",
+    "short_description": "Access denied error",
+    "description": "User reports: Access denied error. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Expired session/token",
+    "resolution_steps": [
+      "Grant required permissions",
+      "Retry login"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "access",
+      "denied",
+      "error"
+    ]
+  },
+  {
+    "ticket_id": "INC2096",
+    "short_description": "WiFi keeps dropping intermittently",
+    "description": "User reports: WiFi keeps dropping intermittently. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Incorrect credentials",
+    "resolution_steps": [
+      "Check network connection",
+      "Reconnect",
+      "Restart router"
+    ],
+    "category": "Security",
+    "subcategory": "Firewall",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "wifi",
+      "keeps",
+      "dropping"
+    ]
+  },
+  {
+    "ticket_id": "INC2097",
+    "short_description": "Database connection timeout",
+    "description": "User reports: Database connection timeout. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Outdated client software",
+    "resolution_steps": [
+      "Optimize queries",
+      "Restart DB service"
+    ],
+    "category": "Security",
+    "subcategory": "Firewall",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "database",
+      "connection",
+      "timeout"
+    ]
+  },
+  {
+    "ticket_id": "INC2098",
+    "short_description": "Application crashes on launch",
+    "description": "User reports: Application crashes on launch. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Driver incompatibility",
+    "resolution_steps": [
+      "Optimize queries",
+      "Restart DB service"
+    ],
+    "category": "Hardware",
+    "subcategory": "Printer",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "application",
+      "crashes",
+      "on"
+    ]
+  },
+  {
+    "ticket_id": "INC2099",
+    "short_description": "WiFi keeps dropping intermittently",
+    "description": "User reports: WiFi keeps dropping intermittently. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Driver incompatibility",
+    "resolution_steps": [
+      "Optimize queries",
+      "Restart DB service"
+    ],
+    "category": "Software",
+    "subcategory": "Application",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "wifi",
+      "keeps",
+      "dropping"
+    ]
+  },
+  {
+    "ticket_id": "INC2100",
+    "short_description": "VPN disconnects after login",
+    "description": "User reports: VPN disconnects after login. Issue impacts productivity and requires immediate attention.",
+    "root_cause": "Resource overload",
+    "resolution_steps": [
+      "Reconfigure application",
+      "Clear cache",
+      "Restart app"
+    ],
+    "category": "Hardware",
+    "subcategory": "Laptop",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "vpn",
+      "disconnects",
+      "after"
+    ]
+  }
+]

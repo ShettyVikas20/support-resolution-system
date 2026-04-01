@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+pinecone-client
+streamlit
+requests
+ollama
+python-dotenv

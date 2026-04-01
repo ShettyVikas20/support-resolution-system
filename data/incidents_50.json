@@ -1,0 +1,1052 @@
+[
+  {
+    "ticket_id": "INC1001",
+    "short_description": "Issue 1 - system/network/application problem",
+    "description": "User reports issue number 1 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 1, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 1",
+      "Step 2 for issue 1",
+      "Step 3 for issue 1"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag1",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1002",
+    "short_description": "Issue 2 - system/network/application problem",
+    "description": "User reports issue number 2 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 2, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 2",
+      "Step 2 for issue 2",
+      "Step 3 for issue 2"
+    ],
+    "category": "Hardware",
+    "subcategory": "System",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag2",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1003",
+    "short_description": "Issue 3 - system/network/application problem",
+    "description": "User reports issue number 3 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 3, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 3",
+      "Step 2 for issue 3",
+      "Step 3 for issue 3"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag3",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1004",
+    "short_description": "Issue 4 - system/network/application problem",
+    "description": "User reports issue number 4 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 4, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 4",
+      "Step 2 for issue 4",
+      "Step 3 for issue 4"
+    ],
+    "category": "Performance",
+    "subcategory": "Storage",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag4",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1005",
+    "short_description": "Issue 5 - system/network/application problem",
+    "description": "User reports issue number 5 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 5, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 5",
+      "Step 2 for issue 5",
+      "Step 3 for issue 5"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag5",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1006",
+    "short_description": "Issue 6 - system/network/application problem",
+    "description": "User reports issue number 6 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 6, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 6",
+      "Step 2 for issue 6",
+      "Step 3 for issue 6"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag6",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1007",
+    "short_description": "Issue 7 - system/network/application problem",
+    "description": "User reports issue number 7 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 7, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 7",
+      "Step 2 for issue 7",
+      "Step 3 for issue 7"
+    ],
+    "category": "Hardware",
+    "subcategory": "System",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag7",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1008",
+    "short_description": "Issue 8 - system/network/application problem",
+    "description": "User reports issue number 8 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 8, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 8",
+      "Step 2 for issue 8",
+      "Step 3 for issue 8"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag8",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1009",
+    "short_description": "Issue 9 - system/network/application problem",
+    "description": "User reports issue number 9 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 9, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 9",
+      "Step 2 for issue 9",
+      "Step 3 for issue 9"
+    ],
+    "category": "Performance",
+    "subcategory": "Storage",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag9",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1010",
+    "short_description": "Issue 10 - system/network/application problem",
+    "description": "User reports issue number 10 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 10, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 10",
+      "Step 2 for issue 10",
+      "Step 3 for issue 10"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag10",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1011",
+    "short_description": "Issue 11 - system/network/application problem",
+    "description": "User reports issue number 11 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 11, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 11",
+      "Step 2 for issue 11",
+      "Step 3 for issue 11"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag11",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1012",
+    "short_description": "Issue 12 - system/network/application problem",
+    "description": "User reports issue number 12 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 12, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 12",
+      "Step 2 for issue 12",
+      "Step 3 for issue 12"
+    ],
+    "category": "Hardware",
+    "subcategory": "System",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag12",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1013",
+    "short_description": "Issue 13 - system/network/application problem",
+    "description": "User reports issue number 13 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 13, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 13",
+      "Step 2 for issue 13",
+      "Step 3 for issue 13"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag13",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1014",
+    "short_description": "Issue 14 - system/network/application problem",
+    "description": "User reports issue number 14 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 14, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 14",
+      "Step 2 for issue 14",
+      "Step 3 for issue 14"
+    ],
+    "category": "Performance",
+    "subcategory": "Storage",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag14",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1015",
+    "short_description": "Issue 15 - system/network/application problem",
+    "description": "User reports issue number 15 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 15, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 15",
+      "Step 2 for issue 15",
+      "Step 3 for issue 15"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag15",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1016",
+    "short_description": "Issue 16 - system/network/application problem",
+    "description": "User reports issue number 16 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 16, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 16",
+      "Step 2 for issue 16",
+      "Step 3 for issue 16"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag16",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1017",
+    "short_description": "Issue 17 - system/network/application problem",
+    "description": "User reports issue number 17 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 17, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 17",
+      "Step 2 for issue 17",
+      "Step 3 for issue 17"
+    ],
+    "category": "Hardware",
+    "subcategory": "System",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag17",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1018",
+    "short_description": "Issue 18 - system/network/application problem",
+    "description": "User reports issue number 18 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 18, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 18",
+      "Step 2 for issue 18",
+      "Step 3 for issue 18"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag18",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1019",
+    "short_description": "Issue 19 - system/network/application problem",
+    "description": "User reports issue number 19 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 19, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 19",
+      "Step 2 for issue 19",
+      "Step 3 for issue 19"
+    ],
+    "category": "Performance",
+    "subcategory": "Storage",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag19",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1020",
+    "short_description": "Issue 20 - system/network/application problem",
+    "description": "User reports issue number 20 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 20, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 20",
+      "Step 2 for issue 20",
+      "Step 3 for issue 20"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag20",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1021",
+    "short_description": "Issue 21 - system/network/application problem",
+    "description": "User reports issue number 21 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 21, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 21",
+      "Step 2 for issue 21",
+      "Step 3 for issue 21"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag21",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1022",
+    "short_description": "Issue 22 - system/network/application problem",
+    "description": "User reports issue number 22 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 22, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 22",
+      "Step 2 for issue 22",
+      "Step 3 for issue 22"
+    ],
+    "category": "Hardware",
+    "subcategory": "System",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag22",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1023",
+    "short_description": "Issue 23 - system/network/application problem",
+    "description": "User reports issue number 23 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 23, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 23",
+      "Step 2 for issue 23",
+      "Step 3 for issue 23"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag23",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1024",
+    "short_description": "Issue 24 - system/network/application problem",
+    "description": "User reports issue number 24 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 24, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 24",
+      "Step 2 for issue 24",
+      "Step 3 for issue 24"
+    ],
+    "category": "Performance",
+    "subcategory": "Storage",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag24",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1025",
+    "short_description": "Issue 25 - system/network/application problem",
+    "description": "User reports issue number 25 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 25, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 25",
+      "Step 2 for issue 25",
+      "Step 3 for issue 25"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag25",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1026",
+    "short_description": "Issue 26 - system/network/application problem",
+    "description": "User reports issue number 26 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 26, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 26",
+      "Step 2 for issue 26",
+      "Step 3 for issue 26"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag26",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1027",
+    "short_description": "Issue 27 - system/network/application problem",
+    "description": "User reports issue number 27 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 27, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 27",
+      "Step 2 for issue 27",
+      "Step 3 for issue 27"
+    ],
+    "category": "Hardware",
+    "subcategory": "System",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag27",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1028",
+    "short_description": "Issue 28 - system/network/application problem",
+    "description": "User reports issue number 28 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 28, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 28",
+      "Step 2 for issue 28",
+      "Step 3 for issue 28"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag28",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1029",
+    "short_description": "Issue 29 - system/network/application problem",
+    "description": "User reports issue number 29 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 29, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 29",
+      "Step 2 for issue 29",
+      "Step 3 for issue 29"
+    ],
+    "category": "Performance",
+    "subcategory": "Storage",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag29",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1030",
+    "short_description": "Issue 30 - system/network/application problem",
+    "description": "User reports issue number 30 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 30, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 30",
+      "Step 2 for issue 30",
+      "Step 3 for issue 30"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag30",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1031",
+    "short_description": "Issue 31 - system/network/application problem",
+    "description": "User reports issue number 31 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 31, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 31",
+      "Step 2 for issue 31",
+      "Step 3 for issue 31"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag31",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1032",
+    "short_description": "Issue 32 - system/network/application problem",
+    "description": "User reports issue number 32 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 32, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 32",
+      "Step 2 for issue 32",
+      "Step 3 for issue 32"
+    ],
+    "category": "Hardware",
+    "subcategory": "System",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag32",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1033",
+    "short_description": "Issue 33 - system/network/application problem",
+    "description": "User reports issue number 33 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 33, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 33",
+      "Step 2 for issue 33",
+      "Step 3 for issue 33"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag33",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1034",
+    "short_description": "Issue 34 - system/network/application problem",
+    "description": "User reports issue number 34 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 34, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 34",
+      "Step 2 for issue 34",
+      "Step 3 for issue 34"
+    ],
+    "category": "Performance",
+    "subcategory": "Storage",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag34",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1035",
+    "short_description": "Issue 35 - system/network/application problem",
+    "description": "User reports issue number 35 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 35, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 35",
+      "Step 2 for issue 35",
+      "Step 3 for issue 35"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag35",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1036",
+    "short_description": "Issue 36 - system/network/application problem",
+    "description": "User reports issue number 36 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 36, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 36",
+      "Step 2 for issue 36",
+      "Step 3 for issue 36"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag36",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1037",
+    "short_description": "Issue 37 - system/network/application problem",
+    "description": "User reports issue number 37 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 37, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 37",
+      "Step 2 for issue 37",
+      "Step 3 for issue 37"
+    ],
+    "category": "Hardware",
+    "subcategory": "System",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag37",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1038",
+    "short_description": "Issue 38 - system/network/application problem",
+    "description": "User reports issue number 38 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 38, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 38",
+      "Step 2 for issue 38",
+      "Step 3 for issue 38"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag38",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1039",
+    "short_description": "Issue 39 - system/network/application problem",
+    "description": "User reports issue number 39 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 39, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 39",
+      "Step 2 for issue 39",
+      "Step 3 for issue 39"
+    ],
+    "category": "Performance",
+    "subcategory": "Storage",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag39",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1040",
+    "short_description": "Issue 40 - system/network/application problem",
+    "description": "User reports issue number 40 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 40, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 40",
+      "Step 2 for issue 40",
+      "Step 3 for issue 40"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag40",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1041",
+    "short_description": "Issue 41 - system/network/application problem",
+    "description": "User reports issue number 41 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 41, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 41",
+      "Step 2 for issue 41",
+      "Step 3 for issue 41"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag41",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1042",
+    "short_description": "Issue 42 - system/network/application problem",
+    "description": "User reports issue number 42 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 42, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 42",
+      "Step 2 for issue 42",
+      "Step 3 for issue 42"
+    ],
+    "category": "Hardware",
+    "subcategory": "System",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag42",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1043",
+    "short_description": "Issue 43 - system/network/application problem",
+    "description": "User reports issue number 43 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 43, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 43",
+      "Step 2 for issue 43",
+      "Step 3 for issue 43"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag43",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1044",
+    "short_description": "Issue 44 - system/network/application problem",
+    "description": "User reports issue number 44 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 44, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 44",
+      "Step 2 for issue 44",
+      "Step 3 for issue 44"
+    ],
+    "category": "Performance",
+    "subcategory": "Storage",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag44",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1045",
+    "short_description": "Issue 45 - system/network/application problem",
+    "description": "User reports issue number 45 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 45, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 45",
+      "Step 2 for issue 45",
+      "Step 3 for issue 45"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag45",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1046",
+    "short_description": "Issue 46 - system/network/application problem",
+    "description": "User reports issue number 46 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 46, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 46",
+      "Step 2 for issue 46",
+      "Step 3 for issue 46"
+    ],
+    "category": "Software",
+    "subcategory": "Email",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag46",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1047",
+    "short_description": "Issue 47 - system/network/application problem",
+    "description": "User reports issue number 47 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 47, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 47",
+      "Step 2 for issue 47",
+      "Step 3 for issue 47"
+    ],
+    "category": "Hardware",
+    "subcategory": "System",
+    "priority": "P4",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag47",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1048",
+    "short_description": "Issue 48 - system/network/application problem",
+    "description": "User reports issue number 48 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 48, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 48",
+      "Step 2 for issue 48",
+      "Step 3 for issue 48"
+    ],
+    "category": "Access",
+    "subcategory": "Login",
+    "priority": "P1",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag48",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1049",
+    "short_description": "Issue 49 - system/network/application problem",
+    "description": "User reports issue number 49 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 49, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 49",
+      "Step 2 for issue 49",
+      "Step 3 for issue 49"
+    ],
+    "category": "Performance",
+    "subcategory": "Storage",
+    "priority": "P2",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag49",
+      "issue",
+      "support"
+    ]
+  },
+  {
+    "ticket_id": "INC1050",
+    "short_description": "Issue 50 - system/network/application problem",
+    "description": "User reports issue number 50 affecting system performance or connectivity with noticeable impact on daily tasks.",
+    "root_cause": "Root cause identified for issue 50, typically related to configuration, outdated software, or user error.",
+    "resolution_steps": [
+      "Step 1 for issue 50",
+      "Step 2 for issue 50",
+      "Step 3 for issue 50"
+    ],
+    "category": "Network",
+    "subcategory": "VPN",
+    "priority": "P3",
+    "status": "Resolved",
+    "is_validated": true,
+    "tags": [
+      "tag50",
+      "issue",
+      "support"
+    ]
+  }
+]
